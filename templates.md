@@ -40,6 +40,12 @@ template with-args{
 }
 
 template without-args {
+    load{
+        say load
+    }
+    tick{
+        say tick
+    }
     with {
         say this has no arguments
     }
