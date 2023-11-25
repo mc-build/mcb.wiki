@@ -1,0 +1,99 @@
+templates are a means of defining a sort of compile time function which the result is inlined into your code.
+# definition
+
+a template definition contains atleast one signature definition as well as an optional `tick` and `load` block.
+
+a template signature consists of the with keyword followed by zero or more arguments 
+`with [...params]`
+an argument is either a literal if it is just a name or a name with a type `<name>:<type>`
+
+ex.
+`with a number:int`
+this would match a literal `a` followed by any integer value
+
+when parsing a value the signatures are checked in the order of definition. its best to have your least specific signatures last and most specific first.
+
+# types
+- `raw` - this will just grab the rest of the current argument string and pass it through as is.
+- `float` - this will match any number
+- `int` - this will match any integer
+- `js` - this expects an inline javascript block and will pass the computed value as is without stringifying it
+- `word` - this will pass the everything up intil the end of the input or the next space
+
+# caveats
+if your passing a inline javascript block to anything other than a `js` argument it will be interpreted and the string result should match exactly one argument.
+
+# examples
+
+`example.mcbt`
+```
+template with-args{
+    with a:int b:int c:int {
+        say a=<%a%>
+        say b=<%b%>
+        say c=<%c%>
+    }
+    with a:int b:raw {
+        say a=<%a%> (<%typeof a%>)
+        say b=<%b%> (<%typeof b%>)
+    }
+}
+
+template without-args {
+    with {
+        say this has no arguments
+    }
+}
+
+template arg-js {
+    with a:js {
+        LOOP(a) as item{
+            say item=<%item%> (<%typeof item%>)
+        }
+    }
+}
+
+template arg-block {
+    with a:block {
+        <%embed(a)%>
+    }
+}
+
+template arg-literal{
+    with test {
+        say test
+    }
+    with bar {
+        say bar
+    }
+}
+```
+
+`main.mcb`
+```
+import ./example.mcbt
+
+function with-args{
+    with-args <%1%> 2
+    #---------
+    with-args 1 2 3
+}
+function without-args{
+    without-args
+}
+
+function js-args{
+    arg-js <%[1,2n,'3',true]%>
+}
+
+function block-args{
+    arg-block {
+        say hi
+    }
+}
+
+function literal-args{
+    arg-literal test
+    arg-literal bar
+}
+```
