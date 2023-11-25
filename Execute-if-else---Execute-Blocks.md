@@ -1,0 +1,21 @@
+execute blocks provide the means to have runtime if/else if/else as well as running multiple commands after an execute statement.
+
+in the case of a conditional execute if/else the if else and else blocks are optional.
+you can have as many if else blocks as you want.
+```
+function block{
+    execute as @a run{
+        say hello
+        say world
+    }
+}
+function if_else{
+    execute if score a b = 2 run {
+        say 1
+    } else execute if score a b = 3 run {
+        say 2
+    } else {
+        say 3
+    }
+}
+```
