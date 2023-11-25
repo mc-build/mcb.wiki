@@ -13,4 +13,4 @@ mc-build language. its a language designed to allow creating datapacks in a smal
   - [[loop|Loop]]
   - [[if / else if / else|if-else-if-else]]
   - [[directories|Directories]]
-  - templates
+  - [[templates|templates]]
