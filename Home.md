@@ -6,7 +6,7 @@ mc-build language. its a language designed to allow creating datapacks in a smal
 
 ## run time
   - [[function definitions|Function Definitions]]
-  - blocks
+  - [[blocks|Blocks]]
   - execute if / else if / else
   - templates
 
