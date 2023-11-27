@@ -1,29 +1,30 @@
-templates are a means of defining a sort of compile time function which the result is inlined into your code.
-# definition
+Templates are a means of defining a sort of compile time function which the result is inlined into your code.
+# Definition
 
-a template definition contains atleast one signature definition as well as an optional `tick` and `load` block.
+A template definition contains atleast one signature definition as well as an optional `tick` and `load` block.
 
-a template signature consists of the with keyword followed by zero or more arguments 
+A template signature consists of the with keyword followed by zero or more arguments 
 `with [...params]`
-an argument is either a literal if it is just a name or a name with a type `<name>:<type>`
+An argument is either a literal if it is just a name or a name with a type `<name>:<type>`
 
 ex.
 `with a number:int`
-this would match a literal `a` followed by any integer value
+This would match a literal `a` followed by any integer value
 
-when parsing a value the signatures are checked in the order of definition. its best to have your least specific signatures last and most specific first.
+When parsing a value the signatures are checked in the order of definition. 
+Its best to have your least specific signatures last and most specific first.
 
-# types
+# Types
 - `raw` - this will just grab the rest of the current argument string and pass it through as is.
 - `float` - this will match any number
 - `int` - this will match any integer
 - `js` - this expects an inline javascript block and will pass the computed value as is without stringifying it
 - `word` - this will pass the everything up intil the end of the input or the next space
 
-# caveats
-if your passing a inline javascript block to anything other than a `js` argument it will be interpreted and the string result should match exactly one argument.
+# Caveats
+if your passing a inline JavaScript block to anything other than a `js` argument it will be interpreted and the string result should match exactly one argument.
 
-# examples
+# Examples
 
 `example.mcbt`
 ```
