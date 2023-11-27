@@ -3,10 +3,10 @@ The compile time loop allows you to interpret a portion of your codebase multipl
 New to this version of the language there is now multiple options for how it should behave.
 
 overloads:
-- `a:Int`,`b:Int` - this will provide values from `[a,b)` incrementing by 1 or -1.
-- `a:Array` - this will provide each value from the array in order.
-- `a:Object`,`b:Boolean` - this will provide each value key if `b` is false and each value if `b` is true
-- `c:Void->Iterator` - this will provide each value from the produced iterator in order.
+- `a:Int`,`b:Int` - This will provide values from `[a,b)` incrementing by 1 or -1.
+- `a:Array` - This will provide each value from the array in order.
+- `a:Object`,`b:Boolean` - This will provide each value key if `b` is false and each value if `b` is true
+- `c:Void->Iterator` - This will provide each value from the produced iterator in order.
 
 syntax:
 `LOOP(<args>) [as <variable name>] {...}`
