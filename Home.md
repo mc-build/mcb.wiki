@@ -1,16 +1,16 @@
-Welcome to the mcb wiki!
+Welcome to the MCB wiki!
 
-mc-build language. its a language designed to allow creating datapacks in a smaller number of files with some more conveniences.
+mc-build language. It's a language designed to allow creating Data Packs in a smaller number of files with some more conveniences.
 
-# syntax
+# Syntax
 
-## run time
+## Run Time
   - [[function definitions|Function Definitions]]
   - [[blocks|Blocks]]
-  - [[execute if / else if / else / execute block|Execute-if-else---Execute-Blocks]]
+  - [[execute if / else execute / else / execute block|Execute-if-else---Execute-Blocks]]
 
-## compile time
+## Compile Time
   - [[loop|Loop]]
   - [[if / else if / else|if-else-if-else]]
-  - [[directories|Directories]]
-  - [[templates|templates]]
+  - [[Directories|Directories]]
+  - [[Templates|templates]]
