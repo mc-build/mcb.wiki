@@ -1,6 +1,7 @@
 Welcome to the MCB wiki!
 
-mc-build language. It's a language designed to allow creating Data Packs in a smaller number of files with some more conveniences.
+# What is mc-build
+mc-build at its core is a language and tool. It's a language designed to allow creating Data Packs in a smaller number of files with some more conveniences.
 
 # Syntax
 
