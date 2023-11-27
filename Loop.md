@@ -1,6 +1,6 @@
-the compile time loop allows you to interpret a portion of your codebase multiple times with different values.
+The compile time loop allows you to interpret a portion of your codebase multiple times with different values.
 
-new to this version of the language there is now multiple options for how it should behave.
+New to this version of the language there is now multiple options for how it should behave.
 
 overloads:
 - `a:Int`,`b:Int` - this will provide values from `[a,b)` incrementing by 1 or -1.
@@ -10,6 +10,8 @@ overloads:
 
 syntax:
 `LOOP(<args>) [as <variable name>] {...}`
+
+
 ex.
 ```
 function int-int{
