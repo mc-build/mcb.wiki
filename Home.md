@@ -12,6 +12,6 @@ mc-build at its core is a language and tool. It's a language designed to allow c
 
 ## Compile Time
   - [[loop|Loop]]
-  - [[if / else if / else|if-else-if-else]]
+  - [[if / else if / else|Compile-time-if-else-if-else]]
   - [[Directories|Directories]]
   - [[Templates|templates]]
