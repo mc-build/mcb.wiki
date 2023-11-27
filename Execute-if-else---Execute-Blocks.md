@@ -1,7 +1,9 @@
-execute blocks provide the means to have runtime if/else if/else as well as running multiple commands after an execute statement.
+Execute blocks provide the means to have runtime if/else if/else as well as running multiple commands after an execute statement.
 
-in the case of a conditional execute if/else the if else and else blocks are optional.
-you can have as many if else blocks as you want.
+In the case of a conditional execute if/else the `execute else` and `else` blocks are optional.
+you can have as many `execute else` blocks as you want.
+
+ex.
 ```
 function block{
     execute as @a run{
@@ -9,6 +11,7 @@ function block{
         say world
     }
 }
+
 function if_else{
     execute if score a b = 2 run {
         say 1
