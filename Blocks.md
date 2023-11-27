@@ -1,6 +1,6 @@
 Blocks are a means to define a function or set of commands within a command, they can be given a name and can accept macro arguments after the opening curly bracket which will be appended to the function call.
 
-`block [name] { [data]`
+`block [name] { [data] ... }`
 
 ex.
 
