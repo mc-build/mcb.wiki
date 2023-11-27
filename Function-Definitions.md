@@ -1,6 +1,6 @@
-within the mcb language a function can be defined using the `function` keyword at the top level of a file or from within a directory.
+Within the mcb language a function can be defined using the `function` keyword at the top level of a file or from within a directory.
 
-after the function name an optional argument `tick` or `load` can be provided to have the function added the the minecraft tick or load tags.
+After the function name an optional argument `tick` or `load` can be provided to have the function added the the Minecraft tick or load function tags.
 
 `function <name> [modifier] {...}`
 
