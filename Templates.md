@@ -15,11 +15,11 @@ When parsing a value the signatures are checked in the order of definition.
 Its best to have your least specific signatures last and most specific first.
 
 # Types
-- `raw` - this will just grab the rest of the current argument string and pass it through as is.
-- `float` - this will match any number
-- `int` - this will match any integer
-- `js` - this expects an inline javascript block and will pass the computed value as is without stringifying it
-- `word` - this will pass the everything up intil the end of the input or the next space
+- `raw` - This will just grab the rest of the current argument string and pass it through as is.
+- `float` - This will match any number
+- `int` - This will match any integer
+- `js` - This expects an inline JavaScript block and will pass the computed value as is without stringifying it
+- `word` - This will pass the everything up until the end of the input or the next space
 
 # Caveats
 if your passing a inline JavaScript block to anything other than a `js` argument it will be interpreted and the string result should match exactly one argument.
