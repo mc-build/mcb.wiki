@@ -1,7 +1,7 @@
-compile time if/else if/else can be used to conditionally include part of your code based on a javascript condition.
+Compile time if/else if/else can be used to conditionally include part of your code based on a JavaScript condition.
 
 `IF <condition> {...} [ELSE <continuation>]`
-where continuation is either a block or another `IF` expression.
+Where `<continuation>` is either a block or another `IF` expression.
 
 ex.
 assuming `value` is defined.
