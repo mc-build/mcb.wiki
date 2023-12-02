@@ -1,17 +1,16 @@
-Welcome to the MCB wiki!
+Welcome to the MC-Build wiki!
 
-# What is mc-build
-mc-build at its core is a language and tool. It's a language designed to allow creating Data Packs in a smaller number of files with some more conveniences.
+# What is MC-Build?
+MC-Build is a Data Pack pre-compiler that focuses on being easy to learn, while still providing powerful development tools that greatly simplify Data Pack development.
 
-# Syntax
+# Getting Started
+Head over to our [[Getting Started|Getting Started]] page to, well, get started!
 
-## Run Time
-  - [[function definitions|Function Definitions]]
-  - [[blocks|Blocks]]
-  - [[execute if / else execute / else / execute block|Execute-if-else---Execute-Blocks]]
-
-## Compile Time
-  - [[loop|Loop]]
-  - [[if / else if / else|Compile-time-if-else-if-else]]
+## Quick Reference
+  - [[Function Definitions|Function Definitions]]
   - [[Directories|Directories]]
-  - [[Templates|templates]]
+  - [[Blocks|Blocks]]
+  - [[Execute Run and Execute If Else|Execute-Run-and-Execute-If-Else]]
+  - [[Compile-Time LOOPs|Compile-Time-Loops]]
+  - [[Compile-Time IF / ELSE IF / ELSE|Compile-Time-If-Else]]
+  - [[Templates|Templates]]
