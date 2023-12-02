@@ -12,5 +12,5 @@ Head over to our [[Getting Started|Getting Started]] page to, well, get started!
   - [[Blocks|Blocks]]
   - [[Execute Run and Execute If Else|Execute-Run-and-Execute-If-Else]]
   - [[Compile-Time LOOPs|Compile-Time-Loops]]
-  - [[Compile-Time IF / ELSE IF / ELSE|Compile-Time-If-Else]]
+  - [[Compile-Time IF ELSE|Compile‐Time-IF-ELSE]]
   - [[Templates|Templates]]
