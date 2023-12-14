@@ -11,6 +11,6 @@ Head over to our [[Getting Started|Getting Started]] page to, well, get started!
   - [[Directories|Directories]]
   - [[Blocks|Blocks]]
   - [[Execute Run and Execute If Else|Execute-Run-and-Execute-If-Else]]
-  - [[Compile-Time LOOPs|Compile-Time-Loops]]
+  - [[Compile-Time LOOPs|Compile‐Time-Loop]]
   - [[Compile-Time IF ELSE|Compile‐Time-IF-ELSE]]
   - [[Templates|Templates]]
