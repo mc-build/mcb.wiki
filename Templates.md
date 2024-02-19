@@ -1,9 +1,10 @@
 Templates are a means of defining a sort of compile time function which the result is inlined into your code.
+
 # Definition
 
 A template definition contains atleast one signature definition as well as an optional `tick` and `load` block.
 
-A template signature consists of the with keyword followed by zero or more arguments 
+A template signature consists of the with keyword followed by zero or more arguments
 `with [...params]`
 An argument is either a literal if it is just a name or a name with a type `<name>:<type>`
 
@@ -11,10 +12,11 @@ ex.
 `with a number:int`
 This would match a literal `a` followed by any integer value
 
-When parsing a value the signatures are checked in the order of definition. 
+When parsing a value the signatures are checked in the order of definition.
 Its best to have your least specific signatures last and most specific first.
 
 # Types
+
 - `raw` - This will just grab the rest of the current argument string and pass it through as is.
 - `float` - This will match any number
 - `int` - This will match any integer
@@ -22,11 +24,13 @@ Its best to have your least specific signatures last and most specific first.
 - `word` - This will pass the everything up until the end of the input or the next space
 
 # Caveats
+
 if your passing a inline JavaScript block to anything other than a `js` argument it will be interpreted and the string result should match exactly one argument.
 
 # Examples
 
 `example.mcbt`
+
 ```
 template with-args{
     with a:int b:int c:int {
@@ -77,6 +81,7 @@ template arg-literal{
 ```
 
 `main.mcb`
+
 ```
 import ./example.mcbt
 
