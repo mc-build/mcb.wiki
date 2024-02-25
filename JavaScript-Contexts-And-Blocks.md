@@ -1,6 +1,26 @@
-mcb exposes different things to different contexts javascript is run within.
+# JavaScript Blocks
 
-# Multi Line Script blocks
+JavaScript blocks in mc-build allow you to run javascript and effect the output based on the code run.
+
+## inline scripts
+
+inline scripts are snippets, variable references, etc.
+
+`<% code %>`
+
+## multi line blocks
+
+```
+<%%
+//Javascript Code
+%%>
+```
+
+# Contexts
+
+the different script blocks expose different methods to the user.
+
+## Multi Line Script blocks
 
 the return result here is ignored.
 
@@ -22,16 +42,16 @@ returns the function signature of the created function.
 
 `require` require provided by nodejs relative to the current file.
 
-# Inline Expressions
+## Inline Expressions
 
 this is used internally in some cases, ex. when evaluating loops.
 
 `context` the compiler context currently in use.
 
-# Inject values
+## Value Injection
 
 `embed` takes a `BoundBlock` instance provided by a template `block` argument and embeds a reference to it. returns a string of commands produced by evaluating the block.
 
-# Globals
+## Globals
 
 `LOOP` - the method that produces an iterator used for evaluating compile time loops.
